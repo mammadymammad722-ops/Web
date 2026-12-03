@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c0a">
+  <title>محمدرضا شیخ‌الاسلامی | برنامه‌نویس، پژوهشگر، نویسنده</title>
+  <meta name="description" content="پورتفولیوی محمدرضا شیخ‌الاسلامی؛ توسعه نرم‌افزار، فیزیک، پژوهش و جهان‌سازی ادبی.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="محمدرضا شیخ‌الاسلامی">
+  <meta property="og:description" content="یک ذهن، چند مسیر؛ از منطق کد تا قوانین طبیعت و جهان ادبیات.">
+  <meta property="og:locale" content="fa_IR">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" id="navName">م. شیخ‌الاسلامی<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#paths">مسیرها</a><a href="#achievements">دستاوردها</a><a href="#projects">پروژه‌ها</a>
+        <a href="#writing">نوشته‌ها</a><a href="#media">رسانه</a><a href="#contact">ارتباط</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-grid"></div>
+    <div class="wrap hero-content">
+      <div class="eyebrow"><span class="pulse"></span> پورتفولیوی شخصی · ۱۴۰۵</div>
+      <div class="names" id="nameEn"></div>
+      <h1 id="tagline"></h1>
+      <div class="roles" id="roles"></div>
+      <p class="intro" id="intro"></p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">مشاهده پروژه‌ها <span>↙</span></a>
+        <a class="button secondary" href="#contact">راه‌های ارتباطی</a>
+      </div>
+      <div class="hero-foot"><span>فناوری</span><i></i><span>علم</span><i></i><span>ادبیات</span></div>
+    </div>
+    <svg class="threads" viewBox="0 0 1000 130" aria-hidden="true" preserveAspectRatio="none">
+      <path class="draw" d="M 920 0 C 900 75, 580 42, 500 130"/>
+      <path class="draw" d="M 500 0 L 500 130"/>
+      <path class="draw" d="M 80 0 C 100 75, 420 42, 500 130"/>
+    </svg>
+  </header>
+
+  <main class="wrap">
+    <section id="paths">
+      <div class="section-head"><div><span class="kicker">01 / مسیرها</span><h2>سه مسیر، یک ذهن</h2></div><p class="lead">تفکر تحلیلی، توسعه فنی، کنجکاوی علمی و تخیل خلاق؛ هر سه از یک نقطه شروع می‌شوند.</p></div>
+      <div class="paths" id="pathList"></div>
+      <div class="education" id="edu"></div>
+    </section>
+
+    <section id="achievements">
+      <div class="section-head"><div><span class="kicker">02 / افتخارات</span><h2>دستاوردها</h2></div><p class="lead">مسیر علمی و رقابتی، به ترتیب زمانی. جزئیات بر اساس اطلاعات اعلام‌شده توسط صاحب سایت درج شده‌اند.</p></div>
+      <div class="timeline" id="tl"></div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head"><div><span class="kicker">03 / اجرا و تجربه</span><h2>پروژه‌ها</h2></div><p class="lead">از ایده تا محصول؛ پروژه‌های انجام‌شده، در حال توسعه و اهداف آینده از هم تفکیک شده‌اند.</p></div>
+      <div class="projects" id="projList"></div>
+    </section>
+
+    <section id="writing">
+      <div class="section-head"><div><span class="kicker">04 / روایت و تخیل</span><h2>نوشته‌ها و جهان‌سازی</h2></div><p class="lead">نوشتن فقط تولید داستان نیست؛ طراحی تاریخ، جغرافیا، فرهنگ و پیوند میان روایت‌هاست.</p></div>
+      <div class="writing" id="books"></div>
+      <div class="universe" id="universe"></div>
+    </section>
+
+    <section id="media">
+      <div class="section-head"><div><span class="kicker">05 / انتشار و یادگیری</span><h2>رسانه و گواهینامه‌ها</h2></div><p class="lead">فعالیت رسانه‌ای و دوره‌های آموزشی تکمیل‌شده.</p></div>
+      <div class="media-panel"><div class="media-mark">▶</div><div><h3 id="mediaTitle"></h3><p id="mediaText"></p></div></div>
+      <div class="chips" id="certs"></div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head"><div><span class="kicker">06 / ارتباط</span><h2>در تماس باشیم</h2></div><p class="lead">برای همکاری، گفت‌وگوی فنی یا تبادل ایده.</p></div>
+      <div class="contact-panel">
+        <div class="avatar" id="photo">م‌خ</div>
+        <div class="contact-copy"><h3 id="contactName"></h3><p>برنامه‌نویسی، علم و داستان؛ سه زمینه برای شروع یک گفت‌وگوی خوب.</p><div class="chips" id="links"></div></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span id="footerName"></span><span>طراحی‌شده با تمرکز بر سادگی، سرعت و محتوا.</span><a href="#top">بازگشت به بالا ↑</a></div></footer>
+
+  <script src="data/profile.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
